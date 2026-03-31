@@ -32,7 +32,7 @@
   <img src="https://img.shields.io/github/stars/ForOneIce?color=FFD93D&label=Stars&logo=github&logoColor=black&style=flat-square"/>
   
   <!-- 咖啡按钮 -->
-  <a href="https://www.buymeacoffee.com/iceflake0" target="_blank">
+  <a href="https://ko-fi.com/iceflake0" target="_blank">
     <img src="https://cdn.buymeacoffee.com/buttons/v2/default-red.png" width="200" />
   </a>
 
