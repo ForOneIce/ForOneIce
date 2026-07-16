@@ -41,3 +41,7 @@
 <div align="center">
   <img src="https://count.getloli.com/@ForOneIce?theme=love-and-deepspace&padding=7&offset=0&align=center&scale=1&pixelated=1&darkmode=0"/>
 </div>
+
+<div align="center" width="50%">
+<img width="386" height="386" alt="cb99dcfdf518a4818b58e3d63d9648bb" src="https://github.com/user-attachments/assets/874e2996-006f-4a61-9089-6ff654d435d4" />
+</div>
