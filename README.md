@@ -4,10 +4,6 @@
   <img src="https://readme-typing-svg.herokuapp.com?font=Gloria+Hallelujah&size=25&duration=3000&pause=1000&color=80b3c4&center=true&vCenter=true&width=435&lines=Hi+!+I'm+Ice+🧊;Welcome+to+my+workspace!+🍵;Inpf+%2B+Create+%2B+Explore+%3D+ICE+✨" alt="typing" />
   <br/><br/>
   
-  <!-- 连续贡献 -->
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ForOneIce&theme=shadow-blue&date_format=%5BY%20%5DM%20j" alt="streak" />
-  <br/><br/>
-  
   <!-- 贡献图 -->
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=ForOneIce&theme=dracula&bg_color=FFF5F5&color=FF6B6B&line=4ECDC4&point=FF6B6B&area=true&hide_border=true" alt="activity" />
 
