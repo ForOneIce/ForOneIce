@@ -3,9 +3,6 @@
   <!-- 动态打字效果 -->
   <img src="https://readme-typing-svg.herokuapp.com?font=Gloria+Hallelujah&size=25&duration=3000&pause=1000&color=80b3c4&center=true&vCenter=true&width=435&lines=Hi+!+I'm+Ice+🧊;Welcome+to+my+workspace!+🍵;Inpf+%2B+Create+%2B+Explore+%3D+ICE+✨" alt="typing" />
   <br/><br/>
-  
-  <!-- 贡献图 -->
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ForOneIce&theme=dracula&bg_color=FFF5F5&color=FF6B6B&line=4ECDC4&point=FF6B6B&area=true&hide_border=true" alt="activity" />
 
 </div>
 <br/><br/>
@@ -38,6 +35,13 @@
   <img src="https://count.getloli.com/@ForOneIce?theme=love-and-deepspace&padding=7&offset=0&align=center&scale=1&pixelated=1&darkmode=0"/>
 </div>
 
+<div align="center">
+<a href="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats?user_id=155423163" target="_blank">
+  <img src="https://next.ossinsight.io/widgets/official/compose-user-dashboard-stats/thumbnail.png?user_id=155423163&image_size=auto&color_scheme=light" width="770" height="auto" alt="Dashboard stats of @ForOneIce">
+</a>
+</div>
+
 <div align="center" width="50%">
 <img width="386" height="386" alt="cb99dcfdf518a4818b58e3d63d9648bb" src="https://github.com/user-attachments/assets/874e2996-006f-4a61-9089-6ff654d435d4" />
 </div>
+
